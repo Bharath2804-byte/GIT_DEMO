@@ -6,3 +6,6 @@ def subtraction(num1,num2):
 
 def mumltiplication(num1,num2):
     return num1*num2
+    
+def division(num1,num2):
+    return num1/num2
